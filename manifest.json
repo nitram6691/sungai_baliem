@@ -1,0 +1,56 @@
+{
+  "name": "Kelompok Membaca Kitab Suci - Santo Hieronimus",
+  "short_name": "KMKS Hieronimus",
+  "description": "Aplikasi jurnal bacaan Kitab Suci untuk Kelompok Santo Hieronimus, Paroki Brayat Minulyo.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#4a7c59",
+  "background_color": "#f0f5f1",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": [
+    "lifestyle",
+    "education"
+  ],
+  "shortcuts": [
+    {
+      "name": "Mulai Bacaan Hari Ini",
+      "short_name": "Bacaan",
+      "description": "Buka jurnal bacaan hari ini",
+      "url": "./index.html",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
